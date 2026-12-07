@@ -16,6 +16,37 @@
     .info{margin:42px 0 52px;display:grid;grid-template-columns:1fr 1fr;gap:18px}.info-card{padding:27px;border:1px solid #ffffff16;border-radius:22px;background:linear-gradient(135deg,#11162b,#0b0d1a)}.info-card h3{margin:0 0 10px;font-size:20px}.info-card p{margin:0;color:var(--muted);line-height:1.75;font-size:13px}.contact{margin:50px 0 38px;padding:35px;border-radius:26px;border:1px solid #6860c866;background:radial-gradient(ellipse at 90% 0%,#7e2dbe35,transparent 45%),linear-gradient(120deg,#101a2b,#141026);display:flex;align-items:center;justify-content:space-between;gap:25px}.contact h2{margin:0 0 9px;font-size:clamp(25px,4vw,38px);letter-spacing:-.04em}.contact p{color:var(--muted);margin:0;line-height:1.7;font-size:13px}.contact-actions{display:flex;gap:10px;flex-wrap:wrap}footer{border-top:1px solid #ffffff12;padding:25px 0 35px;color:#8f94b2;font-size:11px;line-height:1.8}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.legal{max-width:900px;margin-top:12px}.legal a{color:#cad4e4;text-decoration:underline;text-underline-offset:3px}
     @media(max-width:850px){.hero{grid-template-columns:1fr;gap:30px;padding-top:52px}.logo-card{max-width:460px;margin:auto}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.links{gap:13px}.nav .btn{padding:11px 13px}}@media(max-width:560px){.nav{height:68px}.brand img{width:42px;height:42px}.brand{font-size:13px}.links a:not(.btn){display:none}.hero{padding:42px 0 35px;min-height:auto}h1{font-size:45px}.hero p{font-size:14px}.grid{grid-template-columns:1fr}.product{min-height:205px}.section-head{align-items:start;flex-direction:column}.count{display:none}.info{grid-template-columns:1fr;margin:35px 0}.contact{padding:25px;align-items:flex-start;flex-direction:column}.contact-actions{width:100%}.contact-actions .btn{flex:1}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  
+    /* THEME 3 — STREAMING CINÉMA PREMIUM */
+    :root{--bg:#080809;--panel:#171113;--line:#392127;--text:#fff8f7;--muted:#c0aeb1;--cyan:#ff3b4f;--purple:#a10e2b;--pink:#ff8b72}
+    body{background:radial-gradient(ellipse at 75% -10%,#4b101c 0,transparent 40%),radial-gradient(ellipse at 0 45%,#1b090d 0,transparent 34%),var(--bg)}
+    header{background:#080809e8;border-bottom:1px solid #ff35401c}
+    .brand em,.links a:hover,.tick{color:#ff4054}
+    .btn{background:linear-gradient(105deg,#ff354c,#b40d2b 65%,#641020);color:#fff;box-shadow:0 0 30px #e21e382b}
+    .btn:hover{filter:brightness(1.18)}
+    .btn.secondary{background:#ffffff08;color:var(--text);border:1px solid #58232d}
+    .hero{position:relative;padding-top:82px;padding-bottom:66px}
+    .hero:before{content:"";position:absolute;inset:20px -4vw 0 40%;pointer-events:none;background:radial-gradient(ellipse at 65% 40%,#a3152b2b,transparent 62%);z-index:-1}
+    .eyebrow{border-color:#6c2634;background:#1d0c11;color:#f8dfe3}
+    .dot{background:#ff4054;box-shadow:0 0 12px #ff4054}
+    h1 span{background:linear-gradient(100deg,#fff 5%,#ffc1c8 38%,#ff4054 72%,#ff9a7d);-webkit-background-clip:text;background-clip:text}
+    .logo-card{border-color:#662634;background:linear-gradient(145deg,#291017,#0d0b0c);box-shadow:0 25px 90px #000b,0 0 45px #9e17301c}
+    .logo-card:before{background:#e21e3838}
+    .section-head h2{letter-spacing:-.045em}
+    .count{border-color:#54212c;color:#f4dce0;background:#170b0e}
+    .filter{border-color:#40202a;background:#ffffff05;color:#d9c4c9}
+    .filter.active,.filter:hover{background:#35121b;border-color:#ff4054;color:#fff}
+    .product{border-color:#381b23;background:linear-gradient(155deg,#211116,#100c0e 78%);box-shadow:inset 0 1px #ffffff08}
+    .product:hover{border-color:#ff405488;box-shadow:0 15px 35px #0006}
+    .product:before{background:#e21e3824}
+    .mini-logo{background:linear-gradient(135deg,#42121f,#180b11);border-color:#5b2531;color:#ffd5db}
+    .order{border-top-color:#3b1c25}
+    .order b{color:#ff4054}
+    .info-card{border-color:#3c1d27;background:linear-gradient(135deg,#211116,#100c0e)}
+    .contact{border-color:#762738;background:radial-gradient(ellipse at 90% 0%,#a11c353d,transparent 45%),linear-gradient(120deg,#211116,#100c0e)}
+    footer{border-top-color:#2e171e}
+    @media(max-width:850px){.hero{padding-top:52px}}
+
   </style>
 </head>
 <body>
@@ -25,9 +56,9 @@
   </div></header>
   <main class="wrap">
     <section class="hero" id="accueil">
-      <div><div class="eyebrow"><span class="dot"></span> Votre univers streaming</div>
-        <h1>Le streaming,<br><span>en mode néon.</span></h1>
-        <p>Découvrez le catalogue NEON MARKET de solutions et lecteurs de streaming. Choisissez une référence, puis contactez notre équipe pour confirmer les détails, la disponibilité et la compatibilité.</p>
+      <div><div class="eyebrow"><span class="dot"></span> L’expérience streaming, version premium</div>
+        <h1>Vos soirées,<br><span>en version premium.</span></h1>
+        <p>Explorez notre sélection de solutions et lecteurs de streaming. Choisissez votre offre, découvrez les possibilités et contactez notre équipe pour un accompagnement personnalisé.</p>
         <div class="actions"><a class="btn" href="#catalogue">Explorer le catalogue ↓</a><a class="btn secondary" href="https://wa.me/213550505779?text=Bonjour%20Neon%20Market%2C%20je%20souhaite%20un%20conseil." target="_blank" rel="noopener">Parler à un conseiller ↗</a></div>
         <div class="proof"><span><b class="tick">✓</b> Réponse par WhatsApp</span><span><b class="tick">✓</b> Commande accompagnée</span><span><b class="tick">✓</b> Assistance avant achat</span></div>
       </div>
